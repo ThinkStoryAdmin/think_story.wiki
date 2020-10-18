@@ -1,3 +1,9 @@
+Ce page décrit comment installer:
+- [Think Story](# Installation package Think Story)
+- [Matomo](# Installation Matomo)
+- [Concrete5](# Installation Concrete5)
+- [SonarQube et Sonar Scanner (sur Windows)](# SonarQube et Sonar Scanner)
+
 # Installation package Think Story
 
 ## Avec Composer 
@@ -15,8 +21,10 @@ Les templates et types de pages sont actuellement que disponible dans un dump SQ
 ## Sans Composer
 Il y actuellement aucune manière d'installer le package sans composer. Vous pouvez, à priori, installer les packages composer dans le dossier nécéssaire afin d'éviter l'utilisation de composer (qui n'est pas recommendé).
 
+
 # Installation Matomo
 J'ai suivi exactement la documentation officiel: https://matomo.org/docs/installation/
+
 
 # Installation Concrete5
 
@@ -140,6 +148,8 @@ Dans le dossier public du projet, lancer le serveur de développement avec la co
 `php -S localhost:8000`
 
 Il n'est pas recommandé d'utiliser le serveur intégré de PHP pour la serveur de production. Utilisez plutôt Apache.
+
+
 
 # SonarQube et Sonar Scanner
 
