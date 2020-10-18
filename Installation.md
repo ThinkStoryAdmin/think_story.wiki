@@ -1,8 +1,8 @@
 Ce page décrit comment installer:
-- [Think Story](# Installation package Think Story)
-- [Matomo](# Installation Matomo)
-- [Concrete5](# Installation Concrete5)
-- [SonarQube et Sonar Scanner (sur Windows)](# SonarQube et Sonar Scanner)
+- [Think Story](#Installation package Think Story)
+- [Matomo](#Installation Matomo)
+- [Concrete5](#Installation Concrete5)
+- [SonarQube et Sonar Scanner (sur Windows)](#SonarQube et Sonar Scanner)
 
 # Installation package Think Story
 
