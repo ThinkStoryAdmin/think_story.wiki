@@ -12,7 +12,8 @@ Ce document est largement influencé par:
 Il faut netoyer le cache de Concrete5, et supprimer les fichiers dans application/files/cache/*.
 
 # Les fichiers
-Toutes les fichiers de /web (qui contient /application, /concrete, etc) doivent être copiés vers la nouvelle hôte. Vous pouvez cependant ingorer les dossiers /update et /application/files/cache/*.
+Toutes les fichiers de /web (qui contient /application, /concrete, etc) doivent être copiés vers la nouvelle hôte.
+Vous pouvez cependant ingorer les dossiers /update et /application/files/cache/*.
 
 # SQL
 En fonction de votre solution d'hébergement web, il se peut que vous pouvez facilement exporter votre BD (i.e. avec Infomaniak: https://www.infomaniak.com/en/support/faq/2128/exporting-a-mysql-database).
