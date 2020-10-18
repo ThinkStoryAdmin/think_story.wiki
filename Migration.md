@@ -13,6 +13,7 @@ Il faut netoyer le cache de Concrete5, et supprimer les fichiers dans applicatio
 
 # Les fichiers
 Toutes les fichiers de /web (qui contient /application, /concrete, etc) doivent être copiés vers la nouvelle hôte.
+
 Vous pouvez cependant ingorer les dossiers /update et /application/files/cache/*.
 
 # SQL
