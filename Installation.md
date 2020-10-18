@@ -10,10 +10,10 @@ Pour installer le package:
     2.	Aller dans Add Functionnalities / Ajouter Fonctionnalités
     3.	Trouver le package Think Story, qui devraît être en attente d'installation, et installe-le
 
-Les templates et types de pages sont actuellement que disponible dans un dump SQL à cause des problèmes avec le Migration Tool de Concrete5.
+Les templates et types de pages sont actuellement que disponible dans un dump SQL à cause d'un manque de coopérabilité entre le Migration Tool et le système Multilingue de Concrete5.
 
 ## Sans Composer
-Il y actuellement aucune manière d'installer le package sans composer.
+Il y actuellement aucune manière d'installer le package sans composer. Vous pouvez, à priori, installer les packages composer dans le dossier nécéssaire afin d'éviter l'utilisation de composer (qui n'est pas recommendé).
 
 # Installation Matomo
 J'ai suivi exactement la documentation officiel: https://matomo.org/docs/installation/
