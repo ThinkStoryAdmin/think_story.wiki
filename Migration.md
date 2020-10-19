@@ -71,4 +71,4 @@ Il faut que vous modifiez le owner des dossiers de votre site. Utilisez chmod po
 
 ## Si vous avez un erreur de genre `SessionHandler::read(): open(/xyz/web/tmp/sess_abc, O_RDWR) failed: No such file or directory (2)`
 
-Il est fort probable que vous avez la ligne `ini_set('session.save_path', '/path/to/example/directory');` dans les deux fichiers suivants: `/index.php` et `/concrete/src/Session/Storage/Handler/NativeFileSessionHandler.php`, qui sont à supprimer. Cette erreur est assez commun si vous copiez vos données depuis un service d'hébergement de site web comme Infomaniak, GoDaddy, etc. 
+Il est fort probable que vous avez la ligne `ini_set('session.save_path', '/path/to/example/directory');` dans les deux fichiers suivants: `/index.php` et `/concrete/src/Session/Storage/Handler/NativeFileSessionHandler.php`. Il faut que vous supprimez ces lignes. Cette erreur est assez commun si vous copiez vos données depuis un service d'hébergement de site web comme Infomaniak, GoDaddy, etc. 
