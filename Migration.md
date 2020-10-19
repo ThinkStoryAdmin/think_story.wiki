@@ -69,6 +69,6 @@ Votre configuration DB dans `application/config/database.php` n'est pas correcte
 
 Il faut que vous modifiez le owner des dossiers de votre site. Utilisez chmod pour faire cela (chmod -R 777 /votre-site/ est possible, mais pas recommendé pour les sites en production pour des raisons de sécurité).
 
-## Si vous avez un erreur de genre `SessionHandler::read(): open(/home/clients/xyz/web/tmp/sess_abc, O_RDWR) failed: No such file or directory (2)`
+## Si vous avez un erreur de genre `SessionHandler::read(): open(/xyz/web/tmp/sess_abc, O_RDWR) failed: No such file or directory (2)`
 
 Il est fort probable que vous avez cette ligne: `ini_set('session.save_path', '/path/to/example/directory');return;` dans les deux fichiers suivants: `/index.php` et `/concrete/src/Session/Storage/Handler/NativeFileSessionHandler.php`. Cette erreur est assez commun si vous copiez vos données depuis un service d'hébergement de site web comme Infomaniak, GoDaddy, etc. 
