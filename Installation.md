@@ -11,7 +11,8 @@ Ce page décrit comment installer:
 Pour installer le package:
 1.	Télécharger le package
 2.	Mettre le package dans le dossier ` public/package ` de votre installation Concrete5
-3.	Aller dans votre navigateur web, et aller sur votre page admin de votre site.
+3.      Installer les dépendences composer (https://getcomposer.org/doc/03-cli.md#install-i)
+4.	Aller dans votre navigateur web, et aller sur votre page admin de votre site.
     1.	Aller dans le dashboard
     2.	Aller dans Add Functionnalities / Ajouter Fonctionnalités
     3.	Trouver le package Think Story, qui devraît être en attente d'installation, et installe-le
