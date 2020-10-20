@@ -51,7 +51,10 @@ La prochaine étape est importer les données sur votre site.
 Si vous avez installé Concrete5 avec Composer (ce qui est recommandé), les dossiers sont à mettre dans la cible /votre-site/public/...
 Donc, le contenu de "application/" est à mettre dans "votre-site/public/application", "sitemap.xml" est à mettre dans "votre-site/public/", etc.
 
-Si vous écraser un site sur un hôte, faites sur que vous sauvegardez ces deux fichiers: `/index.php` et `/concrete/src/Session/Storage/Handler/NativeFileSessionHandler.php`.
+Si vous écraser un site sur un hôte, faites sur que vous sauvegardez ces fichiers: 
+- `/index.php`
+- `/concrete/src/Session/Storage/Handler/NativeFileSessionHandler.php`
+- `/application/config/database.php`
 
 ## Importer le BD
 Il faut créer une nouvelle DB sur le système auquel vous voulez migrer (qui est décrit sur la page [d'installation](https://github.com/ThinkStoryAdmin/think_story/wiki/Installation)), et ensuite importer le dump dans le nouveau système avec une commande du genre:
@@ -59,13 +62,13 @@ Il faut créer une nouvelle DB sur le système auquel vous voulez migrer (qui es
  mysql -u db_user -p database_name < old_database.sql
 ```
 
-Ensuite il faut que vous metiez à jour votre configuration DB dans Concrete (application/config/database.php)
+Ensuite il faut que vous metiez à jour votre configuration DB dans Concrete (/application/config/database.php)
 
 
 # Erreurs fréquents
 ## Si vous avez un erreur de genre `SQLSTATE[HY000] [2002] No route to host`
 
-Votre configuration DB dans `application/config/database.php` n'est pas correcte, veulliez la vérifier.
+Votre configuration DB dans `/application/config/database.php` n'est pas correcte, veulliez la vérifier.
 
 ## Si vous avez un erreur de genre `Failed to create cache path.`
 
