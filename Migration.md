@@ -6,6 +6,7 @@ Ce document est largement influencé par:
 - https://documentation.concrete5.org/developers/introduction/installation/moving-a-site
 - https://www.concrete5.org/community/forums/installation/move-site-to-new-server
 - https://websitemigrationguides.com/guide.php?migrate=9
+- https://www.infomaniak.com/en/support/faq/2057/transferring-a-website-from-one-web-host-to-anotherchanging-hostsjoining-infomaniak
 
 # Netoyer le cache
 Il faut netoyer le cache de Concrete5, et supprimer les fichiers dans application/files/cache/*.
