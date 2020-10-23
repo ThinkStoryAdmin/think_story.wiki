@@ -11,7 +11,7 @@ Ce page décrit comment installer:
 Pour installer le package:
 1.	Télécharger le package
 2.	Mettre le package dans le dossier ` public/package ` de votre installation Concrete5
-3.	Installer les dépendences composer avec la commande `composer install` (exécutez le dans `/votre-site/public/packages/think_story/`)
+3.	Installer les dépendences composer avec la commande `composerpkg install` (exécutez le dans `/votre-site/public/packages/think_story/`) (plus de détail sur [cette page](https://documentation.concrete5.org/developers/packages/advanced-including-third-party-libraries-in-a-package))
 4.	Aller dans votre navigateur web, et aller sur votre page admin de votre site.
     1.	Aller dans le dashboard
     2.	Aller dans Add Functionnalities / Ajouter Fonctionnalités
