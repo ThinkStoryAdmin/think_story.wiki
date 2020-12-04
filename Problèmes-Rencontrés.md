@@ -91,6 +91,8 @@ Alors il faut donner accès au serveur aux fichiers de votre site avec:
 
 Erreur de type : "Failed to create cache path", réglé en changeant les permissions avec chmod.
 
+Si vous avez une érreure similaire à : https://github.com/concrete5/composer/issues/34, alors il faut que vous éditez le composer.json, en ajoutant `"doctrine/dbal": "2.10.x"` dans la section `require`. Ensuite, exécutez la commande: `composer update`. Vous devriez pouvoir ré-éxécuter la commande `./concrete/bin/concrete5 c5:install -i` sans problèmes.
+
 
 ## Supression du séction de langue crée par défaut
 La section anglais du site a été enlevé. La langue par défaut était la section française. Cependant, après la suppression de la section anglaise, la page Page Report ne fonctionnait plus. Il a fallut nettoyer le cache.
