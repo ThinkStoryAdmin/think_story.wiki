@@ -1,36 +1,11 @@
 Ce page est consacré à décrire les problèmes rencontrés lors de développement ou le déploiement. Il est ici afin d'aider des utilisateurs / développeurs futurs.
 
-Je dirais que 10% à 20% du temps passé dans le développement (qui inclut le pré-déploiement) a été perdu à cause de la mauvaise documentation (la documentation officiel) de Concrete5. Plusieurs des problèmes décrits ci-dessus sont 100% à cause de la mauvaise documentation. Même si je trouve que Concrete5 offre beaucoup plus de fonctionnalités que d'autres CMS comme Wordpress, et que le système en soi-même est bon et intéressant, je trouve aussi que la documentation lui fait perdre de son maintenabilité et dévelopabilité. Au lieu d'être assez rapide et facile, ces derniers peuvent êtres assez lents et fastideuse.
-
 # Problèmes rencontrés lors du développement
-
-## Développement du filtre des pages
-
-La manque de documentation sur des filtres de page personnalisés (des filtres que l'on peut coder en faisant des fonctions spéciales de filtrage) a contribué largement au retard pris lors du premier sprint. 
-Cependant, même si le filtre aurait été développé, l'ajout de ce code dans un package n'est pas claire, et même l'utilisation de filtres 
-À la fin, puisqu'il est possible d'appliquer plusieurs filtres de la filé, un filtre de base est utilisé en appliquant plusieurs fois de filtres.
 
 ## Développement de l'attribut timbre
 
-Contrairement aux blocks, les attributs ne puissent pas êtres désinstallés, ni leur tables dans la BD mise à jour, lorsqu'ils sont installés. Puisque la désinstallation nécessite la suppression de fichiers et des modifications dans une dizaine de tables, il est plus facile d'installer un nouveau site Concrete5.
+Il se peut que les attributs développés ne s'installent pas correctement dans un package. La source de ce problème peut être que votre version de C5 minimum n'est pas assez haut (8+) (https://www.concrete5.org/community/forums/customizing_c5/package-attribute-not-installing-orm/#979486).
 
-Il y a des packages qui implémente leurs propres attributs, mais ne suivent pas du tout le tutoriel officiel Concrete5.
-
-Le "tutoriel" manque assez de code nécessaire pour faire fonctionner même l'exemple
-
-Comme avec beaucoup de la documentation Concrete5, il est incomplet et incohérent à des moments avec le fonctionnement actuelle
-
-L'attribut semblait fonctionner, mais suite à plus de tests il ne fonctionnait pas. Le choix de l'image du timbre marchait, mais pas la forme sur chaque page pour choisir si la page était validé (ou pas). Il se trouve que l'utilisation d'un checkbox n'a pas le même comportement à chaque utilisation dans Concrete5, et après 3-5 utilisations il ne fonctionne plus. Cependant un select semble fonctionner à chaque fois.
-
-L'attribut ne pourrait pas être compris dans le package. La documentation officiel Concrete5, encore, n'est pas juste. En effet, dans la documentation, un package PHP qui s'appelle ORM configure les tables dans la base de données qui sont nécessaire lors de l'installation de l'attribut. Ceci marche quand l'attribut n'est pas dans le package, mais quand il l'est, Concrete5 ne fait pas appel à ORM pour installer les tables nécessaires, donc l'attribut n'est pas utilisable et le site elle-même devient partiellement corrompu dû à cette attribut cassé. Pour que ce attribut marche dans le package, il faudrait le ré-implémenter, ce qui n'est pas envisageable à ce moment. Donc, l'attribut va rester à coté. La documentation d'installation du package va être modifier pour refléter ceci.
-
-Suite à des discussions sur le forum, et grâce à l'aide de [mesuva](https://www.concrete5.org/profile/-/view/45566/), il a été trouvé que la version minimum du package doit être mis à 8.0 + pour que ce chargement automatique se fait. Le contrôleur du package a été modifier de suite, et tout marche.
-
-Cette exigence n'a pas été bien documenté (il a été mentionné dans un autre section qui n'avait rien avoir avec les attributs).
-
-## Développement de l'importation des données
-
-Il n'y a pas de documentation sur la liaison des pages. Les Namespaces sont le seul ressources, qui n'est pas utile, il faut regarder le Source Core pour le Page Report. Pour l'importation des données il n'est pas claire sur comment importer des fichiers (pour l'image des timbres), il faut se fier sur 1-2 questions dans le forum (mais il n'y a pas de documentation officiel sur l'importation de fichiers).
 
 ## Développement du block impression en PDF
 
@@ -54,23 +29,16 @@ new Mpdf([... ,'tempDir' => __DIR__ . '/custom/temp/dir/path']);
 
 Si le problème survient encore, il faut probablement simplement relancer le serveur.
 
-## Développement de fonction de validation d'un handle d'un attribut d'une collection
-
-CollectionAttributeKey::getByHandle ne retourne pas toujours la bonne objet lorsqu'il est dans des blocks ou des Single Pages. Il semble que dès que l'on passe un string, le résultat est différent que si on passe un string qui a été convertit depuis un objet (même si les valeurs sont les mêmes).
-
-
-## Développement du formulaire de Contact et Mon Scénario
-
-L'objectif a été de mettre toutes les formes de contact dans le package ThinkStory. Cependant, suite à plusieures erreurs et problèmes avec le package officiel d'exportation des données, ceci ne serait pas fait. C'est complètement à cause du package officiel d'exportation des données qui n'arrive pas à bien réimporter le contenu.
-
 
 ## Développement du Thème Think Story
 
 Si les modifications dans defaults ou content.less, ou dans un des presets n'apparaissent pas, il faut aller dans Design -> Customize -> Reset Customizations. Vous ne pourriez pas rapidement développer chaque preset, puisque lorsque vous choississez un des presets, Concrete va sauvegarder toutes les attributs. Il faut donc faire le développement SEULEMENT dans le defaults.less après avoir faire le "Reset Customizations".
 
+
 # Problèmes rencontrés lors du pré-déploiement
 
-Le premier test fut sur l'installation de Concrete5 sur un Raspberry Pi. Cependant, le Raspberry Pi 3B/3B+ qui ont été utilisés n'ont pas eu le RAM nécessaire pour installer le projet Concrete5 avec Composer. La différence entre Ubuntu et Debian a aussi causé quelques délais.
+Le premier test fut sur l'installation de Concrete5 sur un Raspberry Pi. Cependant, le Raspberry Pi 3B/3B+ qui ont été utilisés n'ont pas eu le RAM nécessaire pour installer le projet Concrete5 avec Composer.
+
 
 Debian : "release file for buster not yet valid". Reglée par changement de la date et l'heure du systeme.
 
@@ -109,6 +77,7 @@ Il semble que ceci est un bug qui existe depuis des années, et il semble même 
 Semble être la même que celui-ci; https://www.concrete5.org/developers/bugs/8-5-0/multilingual-setup-leads-to-an-error-on-page-insert-from-root/.
 
 Donc le bug n'a pas été résolue même si les développeurs de C5 l'ont manqué comme résolue. Pour le moment je considère que le changement de séction de langue défaut ou la suppresion du locale qui a été crée lors de l'installation ne sont pas possibles.
+
 
 ## Importation des données dans le package avec CIF
 
@@ -165,10 +134,12 @@ An exception occurred while executing 'insert into CollectionVersions (cID, cvID
 
 Cependant lors du troisième coup, il a marché.
 
+
 ## Problème de Chargement des Pages
 Si les pages n'arrive pas à se charger (localhost couldn't serve ou quelquechose de ce genre), il faut regarder les logs d'apache. 
 
 Si dans le log il y a plein de segmentation fault dernièrements, ce qui a résolut la problème pour moi c'était de simplement faire un reboot.
+
 
 ## Intégration Matomo
 
@@ -176,6 +147,7 @@ Si vous arrivez sur la page web pour faire l'installation (donc ici: https://mat
 
 
 Il est recommandé d'avoir un nouveau utilisateur dans la BD. Si lors de la création des tables / login SQL vous rencontrez des erreurs de genre "peut pas se connecter" ou "cet utilisateur n'a pas accès", créer un nouveau utilisateurs avec les droits d'écriture à la BD Matomo que vous avez crée.
+
 
 # Problèmes rencontrés lors du déploiement
 
@@ -207,13 +179,8 @@ Il a fallut relancer le serveur, ensuite refaire la même action, pour résoudre
 Contrairement à la doc, la fonction tc() ne marche pas comme t() (ou la doc de t() n'est pas exhaustif). tc() peut prendre un variable non-constant comme string à traduire.
 
 ## Problèmes d'installation chez Infomaniak
-Le package Migration Tool (qui est l'outil conseillé depuis la doc officiel de C5). Il y a simplement trop de problèmes en générale avec ce package (qui n'est pas fait pour les éléments multilingue de Concrete5 de toute façon).
 
-* Importing of stacks consistently causes problems on reimport
-* Global Areas (which are stacks) are never imported. However they also consistently break the site once viewed.
-* Images are never properly imported
-
-En plus, l'importation des éléments suivants ne marche pas toujours:
+L'importation des éléments suivants ne marche pas toujours:
 * Express Entities (Topic Color) are not imported
 * Not all block configs are saved
 
@@ -227,7 +194,7 @@ Il a été trouvé que SQL n'a pas été bien désinstallé, et que Debian l'ava
 ## Migration thinkdata.ch
 1: Page Blanche: aucune page chargeait. Il a fallut faire chmod.
 
-2: SessionHandler::read(): open(/home/clients/c294be6d6098ded642d7ce6f28f36a78/web/tmp/sess_jqv0q98q6ku5mi5rrvdfc7q351, O_RDWR) failed: No such file or directory (2)
+2: SessionHandler::read(): open(/home/clients/[random string]/web/tmp/[random string], O_RDWR) failed: No such file or directory (2)
 
 Cette problème très bizzare est de la faute d'infomaniak. Infomaniak a changé deux fichiers: 
 * index.php et 
