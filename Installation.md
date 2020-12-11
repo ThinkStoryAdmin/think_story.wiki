@@ -150,6 +150,7 @@ Dans le dossier public du projet, lancer le serveur de développement avec la co
 
 Il n'est pas recommandé d'utiliser le serveur intégré de PHP pour la serveur de production. Utilisez plutôt Apache.
 
+Si vous avez une érreure similaire à : https://github.com/concrete5/composer/issues/34, alors il faut que vous éditez le composer.json, en ajoutant "doctrine/dbal": "2.10.x" dans la section require. Ensuite, exécutez la commande: composer update. Vous devriez pouvoir ré-éxécuter la commande ./concrete/bin/concrete5 c5:install -i sans problèmes.
 
 
 # SonarQube et Sonar Scanner
