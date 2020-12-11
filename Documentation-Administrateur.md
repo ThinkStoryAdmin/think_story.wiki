@@ -10,3 +10,6 @@ In Dashboard -> Sitemap, click on Dashboard -> Permissions, give Who Can View ac
 In Dashboard -> Page Types -> Page Type Permission, give Can Create Pages of this type
 
 https://github.com/concrete5/concrete5/issues/2603
+
+Donner droits aux Redacteurs Scenarios d'éditer les relations express Topic <-> Color
+https://www.concrete5.org/community/forums/chat/editing-form-permissions
