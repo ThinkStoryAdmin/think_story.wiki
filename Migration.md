@@ -2,6 +2,10 @@ Afin de faciliter la migration et l'intégrité des données, il y a un SQL dump
 
 Il faut quand-même installer Concrete5 comme qui est décrit sur la page [d'installation](https://github.com/ThinkStoryAdmin/think_story/wiki/Installation), mais il n'est pas nécessaire de créer un site ou d'installer le package ThinkStory.
 
+Liens utiles:
+- https://linuxize.com/post/how-to-back-up-and-restore-mysql-databases-with-mysqldump/
+- https://www.cyberciti.biz/faq/how-to-zip-a-folder-in-ubuntu-linux/
+
 Ce document est largement influencé par:
 - https://documentation.concrete5.org/developers/introduction/installation/moving-a-site
 - https://www.concrete5.org/community/forums/installation/move-site-to-new-server
