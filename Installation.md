@@ -150,7 +150,7 @@ Dans le dossier public du projet, lancer le serveur de développement avec la co
 
 Il n'est pas recommandé d'utiliser le serveur intégré de PHP pour la serveur de production. Utilisez plutôt Apache.
 
-Si vous avez une érreure similaire à : https://github.com/concrete5/composer/issues/34, alors il faut que vous ajoutez la dépendence doctrine/dbal (version 2.10) en exécutant la command: `composer require doctrine/dbal:2.10.x`. Ensuite, exécutez la commande: `composer update`. Vous devriez pouvoir ré-éxécuter la commande ./concrete/bin/concrete5 c5:install -i sans problèmes.
+Si vous avez une érreure similaire à : https://github.com/concrete5/composer/issues/34, alors il faut que vous ajoutez la dépendence doctrine/dbal (version 2.10) en exécutant la command: `composer require doctrine/dbal:2.10.x` dans le dossier racine de votre site (ie `/var/ ... /think_data/`. Ensuite, exécutez la commande: `composer update`. Vous devriez pouvoir ré-éxécuter la commande ./concrete/bin/concrete5 c5:install -i sans problèmes.
 
 
 # SonarQube et Sonar Scanner
