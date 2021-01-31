@@ -11,7 +11,7 @@ Ce page décrit comment installer:
 Pour installer le package:
 1.	Télécharger le package
 2.	Mettre le package dans le dossier ` public/package ` de votre installation Concrete5
-3.	Installer les dépendences composer avec la commande `composerpkg install` (exécutez le dans `/votre-site/public/packages/think_story/`) (plus de détail sur [cette page](https://documentation.concrete5.org/developers/packages/advanced-including-third-party-libraries-in-a-package))
+3.	Installer les dépendences composer avec la commande `composer install` (exécutez le dans `/votre-site/public/packages/think_story/`)
 4.	Aller dans votre navigateur web, et aller sur votre page admin de votre site.
     1.	Aller dans le dashboard
     2.	Aller dans Add Functionnalities / Ajouter Fonctionnalités
@@ -20,7 +20,7 @@ Pour installer le package:
 Les templates et types de pages sont actuellement que disponible dans un dump SQL à cause d'un manque de coopérabilité entre le Migration Tool et le système Multilingue de Concrete5.
 
 ## Sans Composer
-Il y actuellement aucune manière d'installer le package sans composer. Vous pouvez, à priori, installer les packages composer dans le dossier nécéssaire afin d'éviter l'utilisation de composer (qui n'est pas recommendé).
+Telechargez un Release, et suivre les memes instructions qu'avant, sauf la 3.
 
 
 # Installation Matomo
